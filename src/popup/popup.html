@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Krillion Answer Sort</title>
+    <link rel="stylesheet" href="./popup.css" />
+  </head>
+  <body>
+    <main class="panel">
+      <header class="header">
+        <img src="/icons/icon-32.png" width="24" height="24" alt="" class="logo" />
+        <div class="title-group">
+          <h1 class="title">Krillion Answer Sort</h1>
+          <span class="version" id="version">v1.0.0</span>
+        </div>
+      </header>
+
+      <div class="divider"></div>
+
+      <label class="toggle-row" for="enabled-toggle">
+        <span class="toggle-copy">
+          <span class="toggle-label">Sorting controls</span>
+          <span class="status" id="status-text">On</span>
+        </span>
+        <span class="switch">
+          <input id="enabled-toggle" type="checkbox" role="switch" checked />
+          <span class="track" aria-hidden="true">
+            <span class="thumb"></span>
+          </span>
+        </span>
+      </label>
+
+      <p class="hint">Applies live on krillion.io answer sheets.</p>
+    </main>
+    <script type="module" src="./popup.ts"></script>
+  </body>
+</html>
